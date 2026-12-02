@@ -1,0 +1,54 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Local databases, financial exports, reconciliation ledgers and generated data
+data/*
+!data/ml/
+data/ml/*
+!data/ml/synthetic_invoices_v2.csv
+
+# Local runtime state and logs
+.run/
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.wal
+*.shm
+
+# Python environments, bytecode and test/tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript dependencies and generated output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Editor and operating-system files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Backups and local exports
+*.bak
+*.backup
+*.orig
+*.old
+*.tmp

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <!-- Subtle background shield/rounded rect -->
+  <rect width="48" height="48" rx="12" fill="#0D111B" stroke="#252D3B" stroke-width="1.5"/>
+  <!-- Left ledger pillar (gateway inflow) -->
+  <line x1="15" y1="11" x2="15" y2="37" stroke="#6485FF" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Right ledger pillar (bank settlement) -->
+  <line x1="33" y1="11" x2="33" y2="37" stroke="#35D6B0" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Reconciling bridge with diamond verification node -->
+  <line x1="15" y1="24" x2="33" y2="24" stroke="#F3F5FA" stroke-width="2.5" stroke-dasharray="2 2"/>
+  <circle cx="24" cy="24" r="3.5" fill="#6485FF" stroke="#F3F5FA" stroke-width="1.5"/>
+</svg>

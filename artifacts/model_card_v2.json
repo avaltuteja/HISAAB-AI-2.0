@@ -1,0 +1,22 @@
+{
+  "name": "HISAAB AI invoice payment risk predictor",
+  "version": "hisaab-risk-compare-v2",
+  "target": "fully paid by due date (0) vs not fully paid by due date (1)",
+  "prediction_time": "invoice issuance",
+  "dataset_provenance": "synthetic_simulated_not_real_customer_data",
+  "methods_compared": [
+    "global_late_rate_baseline",
+    "customer_historical_late_rate_baseline",
+    "logistic_regression",
+    "random_forest",
+    "hist_gradient_boosting"
+  ],
+  "selected_model": "logistic_regression",
+  "calibration": "validation-only sigmoid (Platt scaling)",
+  "intended_use": "academic demonstration and collection prioritization only; not credit underwriting",
+  "known_limitations": [
+    "Synthetic-only; no real-world performance claim",
+    "Test period remained untouched during model selection and calibration",
+    "Permutation importance describes validation-set predictive sensitivity, not causality"
+  ]
+}
